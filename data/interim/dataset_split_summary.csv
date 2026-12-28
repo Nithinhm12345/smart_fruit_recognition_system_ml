@@ -1,0 +1,17 @@
+class_name,total,train,validation,test
+FreshApple,200,140,30,30
+FreshBanana,200,140,30,30
+FreshGrape,200,140,30,30
+FreshGuava,200,140,30,30
+FreshJujube,200,140,30,30
+FreshOrange,193,135,29,29
+FreshPomegranate,200,140,30,30
+FreshStrawberry,200,140,30,30
+RottenApple,200,140,30,30
+RottenBanana,200,140,30,30
+RottenGrape,200,140,30,30
+RottenGuava,200,140,30,30
+RottenJujube,200,140,30,30
+RottenOrange,200,140,30,30
+RottenPomegranate,200,140,30,30
+RottenStrawberry,200,140,30,30

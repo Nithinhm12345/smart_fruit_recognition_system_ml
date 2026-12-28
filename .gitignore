@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+env/
+ENV/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Python logs
+*.log
+*.tmp
+
+# Original dataset and downloaded images
+/data/raw/
+
+# Extracted and cleaned image datasets
+/data/interim/cleaned/
+/data/interim/augmentation_preview/
+
+/data/processed/
+
+# Trained model files - keep large weights outside Git
+*.keras
+*.h5
+*.tflite
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Temporary notebook files
+.ipynb_checkpoints/
+
+# Secret configuration
+.env
+.env.*
+!.env.example
